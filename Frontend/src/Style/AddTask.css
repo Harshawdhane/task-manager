@@ -1,0 +1,16 @@
+.task-card {
+    width: 500px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: #1e293b;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.task-card h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 600;
+}

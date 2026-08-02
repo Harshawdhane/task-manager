@@ -1,0 +1,131 @@
+.table-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.task-table thead {
+    background: #2563eb;
+}
+
+.task-table th {
+    padding: 16px;
+    color: white;
+    text-align: left;
+    font-size: 17px;
+}
+
+.task-table td {
+    padding: 16px;
+    color: #e2e8f0;
+    border-bottom: 1px solid #334155;
+}
+
+.task-table tbody tr:hover {
+    background: #334155;
+}
+
+.task-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.task-table th:first-child,
+.task-table td:first-child {
+    width: 80px;
+    text-align: center;
+}
+
+.table-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.delete-selected-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.delete-selected-btn:hover {
+    background: #b91c1c;
+}
+
+.delete-selected-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background-color: #2563eb;
+}
+
+.edit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+.task-table th:last-child,
+.task-table td:last-child {
+    width: 180px;
+}
+
+.logout-btn {
+    padding: 10px 18px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}
+
+.table-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
